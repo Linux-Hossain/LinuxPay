@@ -1,0 +1,22 @@
+{
+  "latest_version": "2.1.0",
+  "releases": [
+    {
+      "version": "2.1.0",
+      "release_date": "2026-12-22",
+      "download_url": "https://github.com/Linux-Hossain/LinuxPay/releases/download/panel-v2.1.0/LinuxPay-Panel-v2.1.0.zip",
+      "changelog": [
+        {
+          "title": "Version 2.1.0",
+          "details": [
+            "Central LinuxPay GitHub Auto-Update System",
+            "Dynamic site branding & Android app theme sync",
+            "Main owner (#1) privacy & delete protection",
+            "Bangla bKash/Nagad checkout instructions",
+            "Latest LinuxPay-SMS v1.3.3 download links"
+          ]
+        }
+      ]
+    }
+  ]
+}
