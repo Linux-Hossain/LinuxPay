@@ -1,7 +1,7 @@
 {
-  "version_code": 3,
-  "version_name": "1.2.0-linuxpay",
-  "apk_url": "https://github.com/Linux-Hossain/LinuxPay/releases/latest/download/LinuxPay-SMS.apk",
-  "force_update": false,
-  "changelog": "Signed release build with GitHub OTA auto-updater, Android 14+ compatibility, and dynamic webhook theming."
+  "version_code": 4,
+  "version_name": "1.3.0-linuxpay",
+  "apk_url": "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.0-linuxpay/LinuxPay-SMS.apk",
+  "changelog": "SMS Delivery Queue (Sent / Awaiting Internet / Failed), live network banner + auto-retry, Test Webhook button, Check for Updates, Android 13+ notification permission.",
+  "force_update": false
 }
