@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1-linuxpay",
-  "apkUrl": "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.1-linuxpay/LinuxPay-SMS.apk",
-  "changelog": "Sync website name dynamically in foreground notification and app UI."
+  "versionCode": 6,
+  "versionName": "1.3.2-linuxpay",
+  "apkUrl": "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.2-linuxpay/LinuxPay-SMS.apk",
+  "changelog": "Separate Delivery Queue tab with full controls and fixed Preferences link crash."
 }
