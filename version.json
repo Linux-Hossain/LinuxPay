@@ -1,8 +1,8 @@
 {
-    "latest_version":  "1.3.6-linuxpay",
-    "apk_url":  "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.6-linuxpay/LinuxPay-SMS.apk",
-    "changelog":  "Background update notifications + instant background SMS forwarding",
-    "version_name":  "1.3.6-linuxpay",
-    "download_url":  "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.6-linuxpay/LinuxPay-SMS.apk",
-    "version_code":  10
+    "latest_version":  "1.3.7-linuxpay",
+    "apk_url":  "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.7-linuxpay/LinuxPay-SMS.apk",
+    "changelog":  "Inbox ContentObserver + 25s background poll + instant HTTP POST",
+    "version_name":  "1.3.7-linuxpay",
+    "download_url":  "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.7-linuxpay/LinuxPay-SMS.apk",
+    "version_code":  11
 }
