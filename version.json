@@ -1,9 +1,9 @@
 {
-  "latest_version": "1.3.10-linuxpay",
-  "apk_url": "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.10-linuxpay/LinuxPay-SMS.apk",
-  "changelog": "Continuous background SMS reading (WakeLock + AlarmManager + 10s poll)",
-  "version_name": "1.3.10-linuxpay",
-  "download_url": "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.10-linuxpay/LinuxPay-SMS.apk",
-  "version_code": 14,
-  "release_notes": "Continuous background SMS reading even with screen off (WakeLock + AlarmManager + 10s poll)."
+  "latest_version": "1.3.11-linuxpay",
+  "apk_url": "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.11-linuxpay/LinuxPay-SMS.apk",
+  "changelog": "Instant Background SMS via NotificationListenerService (bypasses MIUI/HyperOS blocks)",
+  "version_name": "1.3.11-linuxpay",
+  "download_url": "https://github.com/Linux-Hossain/LinuxPay/releases/download/v1.3.11-linuxpay/LinuxPay-SMS.apk",
+  "version_code": 15,
+  "release_notes": "Production NotificationListenerService + WakeLock + AlarmManager for instant background SMS reading."
 }
